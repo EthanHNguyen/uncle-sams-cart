@@ -1,8 +1,22 @@
 {
   "source": "uncle-sams-cart-archive",
-  "updatedAt": "2026-11-29T21:48:53.809772+00:00",
-  "latestDate": "2026-11-29",
+  "updatedAt": "2026-12-01T04:46:01.016923+00:00",
+  "latestDate": "2026-12-01",
   "receipts": [
+    {
+      "date": "2026-12-01",
+      "path": "/data/archive/2026-12-01.json",
+      "generatedAt": "2026-12-01T04:44:35.430471+00:00",
+      "activeRows": 72320,
+      "itemCount": 5,
+      "titles": [
+        "Modoc National Forest Veterinary Services",
+        "Shawnee National Forest Wildlife and Rodent Shield Installation",
+        "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
+        "BPA Setup - Waste Removal and disposal from Vault toilets & Septic tanks at various sites for the Region 6 National Forest",
+        "Laundry and Uniform Services for the Northern Cheyenne Service Unit, Lame Deer, MT."
+      ]
+    },
     {
       "date": "2026-11-29",
       "path": "/data/archive/2026-11-29.json",
@@ -1240,20 +1254,6 @@
       "path": "/data/archive/2026-09-01.json",
       "generatedAt": "2026-09-01T17:50:32.518207+00:00",
       "activeRows": 85244,
-      "itemCount": 5,
-      "titles": [
-        "Replace Perimeter Fence Pasture 7",
-        "Installation of Livestock Holding Pens and Chutes",
-        "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
-        "BPA Setup - Waste Removal and disposal from Vault toilets & Septic tanks at various sites for the Region 6 National Forest",
-        "Cooked Meats: Pulled Chicken, Beef Crumbles & Pulled Pork for use in Domestic Food Assistance Programs"
-      ]
-    },
-    {
-      "date": "2026-08-31",
-      "path": "/data/archive/2026-08-31.json",
-      "generatedAt": "2026-08-31T20:08:53.297660+00:00",
-      "activeRows": 84134,
       "itemCount": 5,
       "titles": [
         "Replace Perimeter Fence Pasture 7",
