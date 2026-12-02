@@ -1,8 +1,22 @@
 {
   "source": "uncle-sams-cart-archive",
-  "updatedAt": "2026-12-01T04:46:01.016923+00:00",
-  "latestDate": "2026-12-01",
+  "updatedAt": "2026-12-02T12:31:42.895298+00:00",
+  "latestDate": "2026-12-02",
   "receipts": [
+    {
+      "date": "2026-12-02",
+      "path": "/data/archive/2026-12-02.json",
+      "generatedAt": "2026-12-02T12:30:15.358613+00:00",
+      "activeRows": 73873,
+      "itemCount": 5,
+      "titles": [
+        "Modoc National Forest Veterinary Services",
+        "Shawnee National Forest Wildlife and Rodent Shield Installation",
+        "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
+        "BPA Setup - Waste Removal and disposal from Vault toilets & Septic tanks at various sites for the Region 6 National Forest",
+        "Laundry and Uniform Services for the Northern Cheyenne Service Unit, Lame Deer, MT."
+      ]
+    },
     {
       "date": "2026-12-01",
       "path": "/data/archive/2026-12-01.json",
@@ -1247,20 +1261,6 @@
         "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
         "OR-SHELDON-HART MTN NWR CX-VAULT TOILET",
         "BPA Setup - Waste Removal and disposal from Vault toilets & Septic tanks at various sites for the Region 6 National Forest"
-      ]
-    },
-    {
-      "date": "2026-09-01",
-      "path": "/data/archive/2026-09-01.json",
-      "generatedAt": "2026-09-01T17:50:32.518207+00:00",
-      "activeRows": 85244,
-      "itemCount": 5,
-      "titles": [
-        "Replace Perimeter Fence Pasture 7",
-        "Installation of Livestock Holding Pens and Chutes",
-        "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
-        "BPA Setup - Waste Removal and disposal from Vault toilets & Septic tanks at various sites for the Region 6 National Forest",
-        "Cooked Meats: Pulled Chicken, Beef Crumbles & Pulled Pork for use in Domestic Food Assistance Programs"
       ]
     }
   ]
