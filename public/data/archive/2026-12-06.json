@@ -1,0 +1,172 @@
+{
+  "source": "sam.gov-bulk-csv",
+  "generatedAt": "2026-12-06T21:55:13.903312+00:00",
+  "totalRows": 70064,
+  "activeRows": 70064,
+  "method": "curated-top-five-from-deterministic-keyword-scoring-no-llm-no-prices",
+  "items": [
+    {
+      "id": "88588be7beff46fe9de993df188dcd9c",
+      "title": "Modoc National Forest Veterinary Services",
+      "officialTitle": "Modoc National Forest Veterinary Services",
+      "agency": "Agriculture",
+      "agencyFull": "AGRICULTURE, DEPARTMENT OF",
+      "office": "MODOC NATIONAL FOREST",
+      "noticeType": "Award Notice",
+      "postedDate": "2026-11-24 11:02:29",
+      "responseDeadline": "2026-12-08",
+      "placeOfPerformance": "Alturas, CA, USA",
+      "source": "SAM.gov",
+      "url": "https://sam.gov/workspace/contract/opp/88588be7beff46fe9de993df188dcd9c/view",
+      "category": "Animal Logistics",
+      "weirdnessScore": 210,
+      "absurdityBadges": [
+        "Animal Logistics",
+        "Government Vibe"
+      ],
+      "matchedTerms": [
+        "horse",
+        "horses",
+        "burro",
+        "forest"
+      ],
+      "weirdnessReasons": [
+        "animal logistics signal: horse, horses, burro",
+        "government vibe signal: forest"
+      ],
+      "plainEnglish": "It reads like animal logistics inside a federal procurement record. It may be perfectly reasonable — the weird part is seeing it as an official line item."
+    },
+    {
+      "id": "562e90acba7c4f07b91ea6fe1e2a447e",
+      "title": "Shawnee National Forest Wildlife and Rodent Shield Installation",
+      "officialTitle": "Shawnee National Forest Wildlife and Rodent Shield Installation",
+      "agency": "Agriculture",
+      "agencyFull": "AGRICULTURE, DEPARTMENT OF",
+      "office": "USDA-FS, CSA EAST 6",
+      "noticeType": "Solicitation",
+      "postedDate": "2026-11-20 09:46:31",
+      "responseDeadline": "2026-11-30T16:00:00-05:00",
+      "placeOfPerformance": "Vienna, IL, USA",
+      "source": "SAM.gov",
+      "url": "https://sam.gov/workspace/contract/opp/562e90acba7c4f07b91ea6fe1e2a447e/view",
+      "category": "Animal Logistics",
+      "weirdnessScore": 204,
+      "absurdityBadges": [
+        "Animal Logistics",
+        "Government Vibe"
+      ],
+      "matchedTerms": [
+        "wildlife",
+        "rodent",
+        "rodents",
+        "forest"
+      ],
+      "weirdnessReasons": [
+        "animal logistics signal: wildlife, rodent, rodents",
+        "government vibe signal: forest",
+        "federal procurement language around a surprisingly concrete object"
+      ],
+      "plainEnglish": "It reads like animal logistics inside a federal procurement record. It may be perfectly reasonable — the weird part is seeing it as an official line item."
+    },
+    {
+      "id": "675ebfc884844542b3450dbb435ce103",
+      "title": "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
+      "officialTitle": "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
+      "agency": "Veterans Affairs",
+      "agencyFull": "VETERANS AFFAIRS, DEPARTMENT OF",
+      "office": "NATIONAL CEMETERY ADMIN (36C786)",
+      "noticeType": "Sources Sought",
+      "postedDate": "2026-03-19 15:51:08",
+      "responseDeadline": "2026-03-27",
+      "placeOfPerformance": "Phoenix, AZ, USA",
+      "source": "SAM.gov",
+      "url": "https://sam.gov/workspace/contract/opp/675ebfc884844542b3450dbb435ce103/view",
+      "category": "Ceremony Department",
+      "weirdnessScore": 191,
+      "absurdityBadges": [
+        "Ceremony Department",
+        "Oddly Specific Object",
+        "Government Vibe"
+      ],
+      "matchedTerms": [
+        "ceremony",
+        "memorial",
+        "chairs",
+        "toilets",
+        "cemetery"
+      ],
+      "weirdnessReasons": [
+        "ceremony department signal: ceremony, memorial",
+        "oddly specific object signal: chairs, toilets",
+        "government vibe signal: cemetery"
+      ],
+      "plainEnglish": "It reads like ceremony department inside a federal procurement record. It may be perfectly reasonable — the weird part is seeing it as an official line item."
+    },
+    {
+      "id": "8e079ce2771144418d9d714f263669f7",
+      "title": "BPA Setup - Waste Removal and disposal from Vault toilets & Septic tanks at various sites for the Region 6 National Forest",
+      "officialTitle": "BPA Setup - Waste Removal and disposal from Vault toilets & Septic tanks at various sites for the Region 6 National Forest",
+      "agency": "Agriculture",
+      "agencyFull": "AGRICULTURE, DEPARTMENT OF",
+      "office": "USDA-FS, CSA NORTHWEST 2",
+      "noticeType": "Solicitation",
+      "postedDate": "2026-04-28 19:09:36",
+      "responseDeadline": "2031-03-31T12:00:00-07:00",
+      "placeOfPerformance": "USA",
+      "source": "SAM.gov",
+      "url": "https://sam.gov/workspace/contract/opp/8e079ce2771144418d9d714f263669f7/view",
+      "category": "Oddly Specific Object",
+      "weirdnessScore": 177,
+      "absurdityBadges": [
+        "Oddly Specific Object",
+        "Government Vibe"
+      ],
+      "matchedTerms": [
+        "toilets",
+        "waste",
+        "vault",
+        "forest"
+      ],
+      "weirdnessReasons": [
+        "oddly specific object signal: toilets, waste",
+        "government vibe signal: vault, forest",
+        "federal procurement language around a surprisingly concrete object"
+      ],
+      "plainEnglish": "It reads like oddly specific object inside a federal procurement record. It may be perfectly reasonable — the weird part is seeing it as an official line item."
+    },
+    {
+      "id": "befd7b5449944feb8a0db3b95cba0132",
+      "title": "Laundry and Uniform Services for the Northern Cheyenne Service Unit, Lame Deer, MT.",
+      "officialTitle": "Laundry and Uniform Services for the Northern Cheyenne Service Unit, Lame Deer, MT.",
+      "agency": "HHS",
+      "agencyFull": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+      "office": "BILLINGS AREA INDIAN HEALTH SVC",
+      "noticeType": "Sources Sought",
+      "postedDate": "2026-11-16 18:04:17",
+      "responseDeadline": "2026-11-23T16:00:00-07:00",
+      "placeOfPerformance": "Lame Deer, MT, USA",
+      "source": "SAM.gov",
+      "url": "https://sam.gov/workspace/contract/opp/befd7b5449944feb8a0db3b95cba0132/view",
+      "category": "Animal Logistics",
+      "weirdnessScore": 167,
+      "absurdityBadges": [
+        "Animal Logistics",
+        "Ceremony Department",
+        "Oddly Specific Object"
+      ],
+      "matchedTerms": [
+        "deer",
+        "uniform",
+        "laundry"
+      ],
+      "weirdnessReasons": [
+        "animal logistics signal: deer",
+        "ceremony department signal: uniform",
+        "oddly specific object signal: laundry"
+      ],
+      "plainEnglish": "It reads like animal logistics inside a federal procurement record. It may be perfectly reasonable — the weird part is seeing it as an official line item."
+    }
+  ],
+  "archiveDate": "2026-12-06",
+  "archivedAt": "2026-12-06T21:55:58.237452+00:00"
+}
