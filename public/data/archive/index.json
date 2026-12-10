@@ -1,8 +1,22 @@
 {
   "source": "uncle-sams-cart-archive",
-  "updatedAt": "2026-12-09T00:48:20.812328+00:00",
-  "latestDate": "2026-12-09",
+  "updatedAt": "2026-12-10T05:06:47.088194+00:00",
+  "latestDate": "2026-12-10",
   "receipts": [
+    {
+      "date": "2026-12-10",
+      "path": "/data/archive/2026-12-10.json",
+      "generatedAt": "2026-12-10T05:05:20.475104+00:00",
+      "activeRows": 73125,
+      "itemCount": 5,
+      "titles": [
+        "Shawnee National Forest Wildlife and Rodent Shield Installation",
+        "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
+        "BPA Setup - Waste Removal and disposal from Vault toilets & Septic tanks at various sites for the Region 6 National Forest",
+        "BEAR LAKE NWR, ID - FISH SCREEN SOLAR CONVE",
+        "Horses and Mules for Yosemite National Park"
+      ]
+    },
     {
       "date": "2026-12-09",
       "path": "/data/archive/2026-12-09.json",
@@ -1240,20 +1254,6 @@
       "path": "/data/archive/2026-09-09.json",
       "generatedAt": "2026-09-09T17:51:26.184006+00:00",
       "activeRows": 84234,
-      "itemCount": 5,
-      "titles": [
-        "Replace Perimeter Fence Pasture 7",
-        "Installation of Livestock Holding Pens and Chutes",
-        "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
-        "OR-SHELDON-HART MTN NWR CX-VAULT TOILET",
-        "BPA Setup - Waste Removal and disposal from Vault toilets & Septic tanks at various sites for the Region 6 National Forest"
-      ]
-    },
-    {
-      "date": "2026-09-08",
-      "path": "/data/archive/2026-09-08.json",
-      "generatedAt": "2026-09-08T17:56:47.066573+00:00",
-      "activeRows": 84008,
       "itemCount": 5,
       "titles": [
         "Replace Perimeter Fence Pasture 7",
