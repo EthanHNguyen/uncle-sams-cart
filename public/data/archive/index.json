@@ -1,8 +1,22 @@
 {
   "source": "uncle-sams-cart-archive",
-  "updatedAt": "2026-12-10T05:06:47.088194+00:00",
-  "latestDate": "2026-12-10",
+  "updatedAt": "2026-12-11T07:10:44.988937+00:00",
+  "latestDate": "2026-12-11",
   "receipts": [
+    {
+      "date": "2026-12-11",
+      "path": "/data/archive/2026-12-11.json",
+      "generatedAt": "2026-12-11T07:09:49.698309+00:00",
+      "activeRows": 74338,
+      "itemCount": 5,
+      "titles": [
+        "Shawnee National Forest Wildlife and Rodent Shield Installation",
+        "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
+        "Cooked Meats: Beef Crumbles, Pulled Pork and Chicken Fajita Strips for use in Domestic Food Assistance",
+        "BPA Setup - Waste Removal and disposal from Vault toilets & Septic tanks at various sites for the Region 6 National Forest",
+        "BEAR LAKE NWR, ID - FISH SCREEN SOLAR CONVE"
+      ]
+    },
     {
       "date": "2026-12-10",
       "path": "/data/archive/2026-12-10.json",
@@ -1240,20 +1254,6 @@
       "path": "/data/archive/2026-09-10.json",
       "generatedAt": "2026-09-10T17:43:40.863522+00:00",
       "activeRows": 85058,
-      "itemCount": 5,
-      "titles": [
-        "Replace Perimeter Fence Pasture 7",
-        "Installation of Livestock Holding Pens and Chutes",
-        "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
-        "OR-SHELDON-HART MTN NWR CX-VAULT TOILET",
-        "BPA Setup - Waste Removal and disposal from Vault toilets & Septic tanks at various sites for the Region 6 National Forest"
-      ]
-    },
-    {
-      "date": "2026-09-09",
-      "path": "/data/archive/2026-09-09.json",
-      "generatedAt": "2026-09-09T17:51:26.184006+00:00",
-      "activeRows": 84234,
       "itemCount": 5,
       "titles": [
         "Replace Perimeter Fence Pasture 7",
