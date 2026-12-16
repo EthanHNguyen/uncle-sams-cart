@@ -1,42 +1,10 @@
 {
   "source": "sam.gov-bulk-csv",
-  "generatedAt": "2026-12-15T11:30:34.343121+00:00",
-  "totalRows": 75443,
-  "activeRows": 75443,
+  "generatedAt": "2026-12-16T06:59:56.189895+00:00",
+  "totalRows": 75388,
+  "activeRows": 75388,
   "method": "curated-top-five-from-deterministic-keyword-scoring-no-llm-no-prices",
   "items": [
-    {
-      "id": "562e90acba7c4f07b91ea6fe1e2a447e",
-      "title": "Shawnee National Forest Wildlife and Rodent Shield Installation",
-      "officialTitle": "Shawnee National Forest Wildlife and Rodent Shield Installation",
-      "agency": "Agriculture",
-      "agencyFull": "AGRICULTURE, DEPARTMENT OF",
-      "office": "USDA-FS, CSA EAST 6",
-      "noticeType": "Solicitation",
-      "postedDate": "2026-11-20 09:46:31",
-      "responseDeadline": "2026-11-30T16:00:00-05:00",
-      "placeOfPerformance": "Vienna, IL, USA",
-      "source": "SAM.gov",
-      "url": "https://sam.gov/workspace/contract/opp/562e90acba7c4f07b91ea6fe1e2a447e/view",
-      "category": "Animal Logistics",
-      "weirdnessScore": 204,
-      "absurdityBadges": [
-        "Animal Logistics",
-        "Government Vibe"
-      ],
-      "matchedTerms": [
-        "wildlife",
-        "rodent",
-        "rodents",
-        "forest"
-      ],
-      "weirdnessReasons": [
-        "animal logistics signal: wildlife, rodent, rodents",
-        "government vibe signal: forest",
-        "federal procurement language around a surprisingly concrete object"
-      ],
-      "plainEnglish": "It reads like animal logistics inside a federal procurement record. It may be perfectly reasonable — the weird part is seeing it as an official line item."
-    },
     {
       "id": "675ebfc884844542b3450dbb435ce103",
       "title": "National Cemetery Administration - Memorial Day Rentals for Ceremony - National Memorial Cemetery of AZ -- W071",
@@ -158,6 +126,37 @@
       ],
       "weirdnessReasons": [
         "animal logistics signal: bear, fish, wildlife",
+        "federal procurement language around a surprisingly concrete object"
+      ],
+      "plainEnglish": "It reads like animal logistics inside a federal procurement record. It may be perfectly reasonable — the weird part is seeing it as an official line item."
+    },
+    {
+      "id": "0ea84a01759e43079a9f24ed858a8df5",
+      "title": "Horses and Mules for Yosemite National Park",
+      "officialTitle": "Horses and Mules for Yosemite National Park",
+      "agency": "Interior",
+      "agencyFull": "INTERIOR, DEPARTMENT OF THE",
+      "office": "PWR SF/SEA MABO(85000)",
+      "noticeType": "Combined Synopsis/Solicitation",
+      "postedDate": "2026-07-29 19:10:13",
+      "responseDeadline": "2026-08-13T17:00:00-07:00",
+      "placeOfPerformance": "Unknown",
+      "source": "SAM.gov",
+      "url": "https://sam.gov/workspace/contract/opp/0ea84a01759e43079a9f24ed858a8df5/view",
+      "category": "Animal Logistics",
+      "weirdnessScore": 166,
+      "absurdityBadges": [
+        "Animal Logistics",
+        "Government Vibe"
+      ],
+      "matchedTerms": [
+        "horses",
+        "mules",
+        "national park"
+      ],
+      "weirdnessReasons": [
+        "animal logistics signal: horses, mules",
+        "government vibe signal: national park",
         "federal procurement language around a surprisingly concrete object"
       ],
       "plainEnglish": "It reads like animal logistics inside a federal procurement record. It may be perfectly reasonable — the weird part is seeing it as an official line item."
