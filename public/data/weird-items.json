@@ -1,8 +1,8 @@
 {
   "source": "sam.gov-bulk-csv",
-  "generatedAt": "2026-12-26T18:54:40.643431+00:00",
-  "totalRows": 73650,
-  "activeRows": 73650,
+  "generatedAt": "2026-12-27T18:55:01.888223+00:00",
+  "totalRows": 72759,
+  "activeRows": 72759,
   "method": "curated-top-five-from-deterministic-keyword-scoring-no-llm-no-prices",
   "items": [
     {
